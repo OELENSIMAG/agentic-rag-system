@@ -3,3 +3,4 @@ langchain-text-splitters
 voyageai
 python-dotenv
 chromadb
+google-genai
